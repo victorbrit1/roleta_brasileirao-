@@ -26,7 +26,7 @@ function loadCampaign(saved){
 let state=loadCampaign(read(storage)), locked=false, toastTimer, phase="event";
 const pages=[
  ["roleta","wheel","Roleta"],["elenco","shirt","Meu elenco"],["competicoes","cup","Competições"],["classificacao","cup","Classificação"],["regioes","map","Mapa regional"],
- ["mercado","shop","Mercado"],["itens","box","Itens"],["historico","history","Histórico"]
+ ["marcado","shop","Marcado"],["itens","box","Itens"],["historico","history","Histórico"]
 ];
 const slices=[
  ["ELENCO","shirt","#126b53"],["TÉCNICO","user","#174b3e"],["ESTÁDIO","pin","#156249"],["AGENTE","user","#183b32"],
